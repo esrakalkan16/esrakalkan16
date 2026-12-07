@@ -8,7 +8,11 @@ Backend odaklı full-stack yazılım geliştiriciyim. Fırat Üniversitesi Yazı
 - 🗄️ Veriyi Entity Framework ile SQL Server ve PostgreSQL üzerinde modelliyorum
 - 🎨 Ön yüzde Angular, React ve Next.js kullanıyorum
 
-**Araçlar:** C# · ASP.NET Core · EF Core · SQL Server · PostgreSQL · Angular · React · Next.js · Python · Docker · Git
+<img src="developer.svg" width="640" alt="Developer.cs: Esra Kalkan, backend odaklı full-stack; C#, .NET, SQL, ASP.NET Core Web API, Angular, React, Next.js; mezuniyet 2027">
+
+**Araçlar**
+
+<img src="etiketler.svg" width="640" alt="C#, ASP.NET Core, EF Core, Python, Angular, React, Next.js, SQL Server, PostgreSQL, Docker, Git">
 
 🌸 [esrakalkan.com](https://esrakalkan.com) · [LinkedIn](https://www.linkedin.com/in/esrakalkan/)
 
