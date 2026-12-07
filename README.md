@@ -1,6 +1,6 @@
-<img src="maskot-voxel.svg" width="130" align="right" alt="Pembe voxel kedi maskotu">
-
 # Merhaba, ben Esra 👋
+
+<img src="maskot-voxel.svg" width="130" align="right" alt="Pembe voxel kedi maskotu">
 
 Backend odaklı full-stack yazılım geliştiriciyim. Fırat Üniversitesi Yazılım Mühendisliği 4. sınıf öğrencisiyim.
 
