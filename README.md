@@ -1,4 +1,4 @@
-<img src="pembe-kedi.svg" width="90" align="right" alt="">
+<img src="maskot-voxel.svg" width="130" align="right" alt="Pembe voxel kedi maskotu">
 
 # Merhaba, ben Esra 👋
 
